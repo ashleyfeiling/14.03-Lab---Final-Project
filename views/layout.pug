@@ -1,7 +1,70 @@
 doctype html
-html
+html(lang="en")
   head
-    title= title
+    meta(charset="UTF-8")
+    meta(name="viewport" content="width=device-width, initial-scale=1.0")
+    title= title ? title + ' | Downtown Donuts' : 'Downtown Donuts'
+    link(rel="preconnect" href="https://fonts.googleapis.com")
+    link(rel="preconnect" href="https://fonts.gstatic.com" crossorigin)
+    link(href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet")
     link(rel='stylesheet', href='/stylesheets/style.css')
   body
-    block content
+    //- Mobile menu toggle
+    input#nav-toggle(type="checkbox")
+    
+    //- Navigation Header
+    header.header
+      .header__container
+        a.header__logo(href="/")
+          span.header__logo-icon 🍩
+          span.header__logo-text Downtown Donuts
+        
+        label.header__menu-btn(for="nav-toggle")
+          span.header__menu-icon
+        
+        nav.header__nav
+          ul.header__nav-list
+            li.header__nav-item
+              a.header__nav-link(href="/" class=(currentPage === 'home' ? 'active' : '')) Home
+            li.header__nav-item
+              a.header__nav-link(href="/menu" class=(currentPage === 'menu' ? 'active' : '')) Menu
+            li.header__nav-item
+              a.header__nav-link(href="/about" class=(currentPage === 'about' ? 'active' : '')) About Us
+            li.header__nav-item
+              a.header__nav-link(href="/comments" class=(currentPage === 'comments' ? 'active' : '')) Comments
+            li.header__nav-item.header__nav-item--cta
+              a.btn.btn--primary(href="#order") Order Now
+
+    //- Main Content
+    main.main
+      block content
+
+    //- Footer
+    footer.footer
+      .footer__container
+        .footer__grid
+          .footer__section
+            h3.footer__title Downtown Donuts
+            p.footer__text Family-owned since 1992. Serving fresh donuts and premium coffee to our downtown community.
+          
+          .footer__section
+            h3.footer__title Hours
+            p.footer__text Mon - Fri: 6am - 6pm
+            p.footer__text Sat - Sun: 7am - 4pm
+          
+          .footer__section
+            h3.footer__title Location
+            p.footer__text 123 Main Street
+            p.footer__text Downtown, ST 12345
+            p.footer__text (555) 123-4567
+          
+          .footer__section#order
+            h3.footer__title Order Online
+            .footer__order-links
+              a.btn.btn--order(href="https://www.ubereats.com" target="_blank" rel="noopener") 
+                span UberEats
+              a.btn.btn--order(href="https://www.doordash.com" target="_blank" rel="noopener")
+                span DoorDash
+        
+        .footer__bottom
+          p.footer__copyright &copy; #{new Date().getFullYear()} Downtown Donuts. All rights reserved.
