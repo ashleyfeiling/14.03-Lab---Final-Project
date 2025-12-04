@@ -1,0 +1,59 @@
+extends layout
+
+block content
+  //- Comments Hero
+  section.page-hero
+    .page-hero__container
+      h1.page-hero__title Customer Comments
+      p.page-hero__subtitle We love hearing from you! Share your experience with us.
+
+  //- Comments Section
+  section.comments-section
+    .comments-section__container
+      //- Comment Form
+      .comment-form-wrapper
+        h2.section-title Leave a Comment
+        
+        if success
+          .alert.alert--success
+            p Thank you for your comment! We appreciate your feedback.
+        
+        if error
+          .alert.alert--error
+            p= error
+        
+        form.comment-form(method="POST" action="/comments")
+          .form-group
+            label.form-label(for="name") Your Name *
+            input.form-input#name(type="text" name="name" required placeholder="Enter your name")
+          
+          .form-group
+            label.form-label(for="email") Email (optional)
+            input.form-input#email(type="email" name="email" placeholder="your@email.com")
+          
+          .form-group
+            label.form-label(for="message") Your Message *
+            textarea.form-textarea#message(name="message" rows="5" required placeholder="Tell us about your experience...")
+          
+          button.btn.btn--primary.btn--lg(type="submit") Submit Comment
+
+      //- Existing Comments
+      .comments-list-wrapper
+        h2.section-title What Others Are Saying
+        
+        if comments && comments.length > 0
+          .comments-list
+            each comment in comments
+              .comment-card
+                .comment-card__header
+                  .comment-card__avatar
+                    span= comment.name.charAt(0).toUpperCase()
+                  .comment-card__meta
+                    h3.comment-card__name= comment.name
+                    span.comment-card__date= new Date(comment.created_at).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
+                .comment-card__body
+                  p.comment-card__message= comment.message
+        else
+          .comments-empty
+            p.comments-empty__text No comments yet. Be the first to share your experience!
+            .comments-empty__icon 💬

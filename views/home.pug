@@ -1,0 +1,77 @@
+extends layout
+
+block content
+  //- Hero Section
+  section.hero
+    .hero__container
+      .hero__content
+        h1.hero__title Fresh Donuts, 
+          span.hero__title--accent Made Daily
+        p.hero__subtitle Handcrafted with love since 1992. Experience the taste of tradition in every bite.
+        .hero__cta
+          a.btn.btn--primary.btn--lg(href="/menu") View Our Menu
+          a.btn.btn--secondary.btn--lg(href="#order") Order Online
+      .hero__image
+        .hero__donut-icon 🍩
+
+  //- Featured Section
+  section.featured
+    .featured__container
+      h2.section-title Our Favorites
+      .featured__grid
+        .featured__card
+          .featured__card-icon 🍩
+          h3.featured__card-title Classic Glazed
+          p.featured__card-text Our signature glazed donut - light, fluffy, and perfectly sweet. A customer favorite for over 30 years.
+        
+        .featured__card
+          .featured__card-icon 🥓
+          h3.featured__card-title Maple Bacon
+          p.featured__card-text Sweet maple glaze meets crispy bacon. The perfect blend of sweet and savory.
+        
+        .featured__card
+          .featured__card-icon ☕
+          h3.featured__card-title Fresh Coffee
+          p.featured__card-text Locally roasted, freshly brewed. The perfect companion to any donut.
+
+  //- About Preview Section
+  section.about-preview
+    .about-preview__container
+      .about-preview__content
+        h2.section-title Our Story
+        p.about-preview__text Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. For three generations, our family has been waking up before dawn to craft the perfect donut.
+        p.about-preview__text What started as a small corner shop in 1992 has grown into a beloved downtown institution, but our commitment to quality and community has never changed.
+        a.btn.btn--outline(href="/about") Learn More About Us
+      .about-preview__image
+        .about-preview__badge
+          span.about-preview__badge-number 30+
+          span.about-preview__badge-text Years of Service
+
+  //- Testimonial Section
+  section.testimonials
+    .testimonials__container
+      h2.section-title What Our Customers Say
+      .testimonials__grid
+        .testimonial
+          p.testimonial__text "Best donuts in town! The maple bacon is absolutely incredible. Been coming here since I was a kid."
+          .testimonial__author
+            span.testimonial__name - Sarah M.
+        
+        .testimonial
+          p.testimonial__text "Love the coffee and friendly staff. This place feels like home every morning."
+          .testimonial__author
+            span.testimonial__name - Mike T.
+        
+        .testimonial
+          p.testimonial__text "The glazed donuts are perfection! My whole family looks forward to our Saturday morning visits."
+          .testimonial__author
+            span.testimonial__name - Emily R.
+
+  //- CTA Section
+  section.cta-section
+    .cta-section__container
+      h2.cta-section__title Ready for Something Sweet?
+      p.cta-section__text Visit us today or order online for pickup and delivery.
+      .cta-section__buttons
+        a.btn.btn--primary.btn--lg(href="#order") Order Now
+        a.btn.btn--secondary.btn--lg(href="/comments") Leave a Review

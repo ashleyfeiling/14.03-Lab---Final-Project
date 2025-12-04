@@ -1,6 +1,8 @@
 extends layout
 
 block content
-  h1= message
-  h2= error.status
-  pre #{error.stack}
+  section.error-page
+    h1= message || 'Oops!'
+    h2= error.status || 'Something went wrong'
+    p We couldn't find what you're looking for. Maybe it's time for a donut break?
+    a.btn.btn--primary(href="/") Back to Home

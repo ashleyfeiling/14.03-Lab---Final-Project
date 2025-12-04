@@ -1,0 +1,153 @@
+extends layout
+
+block content
+  //- Menu Hero
+  section.page-hero
+    .page-hero__container
+      h1.page-hero__title Our Menu
+      p.page-hero__subtitle Fresh donuts made daily, premium coffee, and more
+
+  //- Menu Content
+  section.menu-section
+    .menu-section__container
+      //- Donuts Category
+      .menu-category
+        h2.menu-category__title
+          span.menu-category__icon 🍩
+          | Donuts
+        .menu-grid
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Classic Glazed
+              span.menu-item__price $1.50
+            p.menu-item__description Light and fluffy yeast donut with our signature vanilla glaze. A timeless favorite.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Chocolate Frosted
+              span.menu-item__price $1.75
+            p.menu-item__description Rich chocolate frosting atop our classic raised donut.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Maple Bacon
+              span.menu-item__price $2.50
+            p.menu-item__description Sweet maple glaze topped with crispy applewood smoked bacon.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Boston Cream
+              span.menu-item__price $2.25
+            p.menu-item__description Filled with vanilla custard and topped with chocolate ganache.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Strawberry Sprinkle
+              span.menu-item__price $1.75
+            p.menu-item__description Pink strawberry frosting with rainbow sprinkles. A kid favorite!
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Apple Fritter
+              span.menu-item__price $2.75
+            p.menu-item__description Chunks of fresh apple folded into cinnamon dough, fried and glazed.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Blueberry Cake
+              span.menu-item__price $2.00
+            p.menu-item__description Dense, moist cake donut bursting with fresh blueberries.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Cinnamon Sugar
+              span.menu-item__price $1.50
+            p.menu-item__description Warm cake donut rolled in cinnamon and sugar.
+
+      //- Coffee Category
+      .menu-category
+        h2.menu-category__title
+          span.menu-category__icon ☕
+          | Coffee & Drinks
+        .menu-grid
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name House Blend Coffee
+              span.menu-item__price $2.00 / $2.50 / $3.00
+            p.menu-item__description Our signature medium roast - smooth, balanced, and locally roasted.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Espresso
+              span.menu-item__price $2.50
+            p.menu-item__description Rich, bold single or double shot of premium espresso.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Latte
+              span.menu-item__price $4.00 / $4.50
+            p.menu-item__description Espresso with steamed milk. Available hot or iced.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Cappuccino
+              span.menu-item__price $3.75
+            p.menu-item__description Equal parts espresso, steamed milk, and foam.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Hot Chocolate
+              span.menu-item__price $3.00
+            p.menu-item__description Rich chocolate with steamed milk, topped with whipped cream.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Fresh Juice
+              span.menu-item__price $3.50
+            p.menu-item__description Orange or apple juice, freshly squeezed.
+
+      //- Specialty Category
+      .menu-category
+        h2.menu-category__title
+          span.menu-category__icon ⭐
+          | Specialty Items
+        .menu-grid
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Donut Holes (Dozen)
+              span.menu-item__price $4.00
+            p.menu-item__description Assorted mini donut holes - perfect for sharing!
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Breakfast Sandwich
+              span.menu-item__price $5.50
+            p.menu-item__description Egg, cheese, and choice of bacon or sausage on a fresh croissant.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Donut Ice Cream Sandwich
+              span.menu-item__price $4.50
+            p.menu-item__description Vanilla ice cream sandwiched between two glazed donuts.
+          
+          .menu-item
+            .menu-item__header
+              h3.menu-item__name Party Box (Dozen)
+              span.menu-item__price $15.00
+            p.menu-item__description A dozen assorted donuts - perfect for meetings and celebrations.
+
+      //- Note
+      .menu-note
+        p
+          strong Note: 
+          | Prices and availability may vary. Please call ahead for large orders or special requests.
+        p Ask about our seasonal specials and custom donut orders for events!
+
+  //- Order CTA
+  section.menu-cta
+    .menu-cta__container
+      h2.menu-cta__title Ready to Order?
+      p.menu-cta__text Skip the line and order ahead for pickup, or get delivery through our partners.
+      .menu-cta__buttons
+        a.btn.btn--primary.btn--lg(href="https://www.ubereats.com" target="_blank" rel="noopener") Order on UberEats
+        a.btn.btn--secondary.btn--lg(href="https://www.doordash.com" target="_blank" rel="noopener") Order on DoorDash

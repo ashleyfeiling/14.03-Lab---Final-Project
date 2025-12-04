@@ -1,0 +1,127 @@
+extends layout
+
+block content
+  //- About Hero
+  section.page-hero
+    .page-hero__container
+      h1.page-hero__title About Us
+      p.page-hero__subtitle A family tradition since 1992
+
+  //- Story Section
+  section.about-section
+    .about-section__container
+      .about-story
+        .about-story__content
+          h2.section-title Our Story
+          p.about-story__text In 1992, Maria and Joseph Donatelli opened a small donut shop on the corner of Main Street with a simple dream: to bring joy to their community, one donut at a time.
+          p.about-story__text Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+          p.about-story__text What started as a humble 10-seat shop has grown into a beloved downtown institution. Three generations later, our family still wakes up before dawn every morning to craft the perfect donut using the same recipes that made us famous.
+        .about-story__image
+          .about-story__badge
+            span.about-story__badge-text Est.
+            span.about-story__badge-year 1992
+
+  //- Values Section
+  section.values-section
+    .values-section__container
+      h2.section-title.section-title--center Our Values
+      .values-grid
+        .value-card
+          .value-card__icon 🌟
+          h3.value-card__title Quality
+          p.value-card__text We use only the finest ingredients - real butter, fresh eggs, and premium chocolate. No shortcuts, no compromises.
+        
+        .value-card
+          .value-card__icon 👨‍👩‍👧‍👦
+          h3.value-card__title Family
+          p.value-card__text We treat every customer like family. Your Saturday morning visit is as important to us as it is to you.
+        
+        .value-card
+          .value-card__icon 🏘️
+          h3.value-card__title Community
+          p.value-card__text Lorem ipsum dolor sit amet, consectetur adipiscing elit. We're proud to support local schools, charities, and events.
+        
+        .value-card
+          .value-card__icon 🌱
+          h3.value-card__title Sustainability
+          p.value-card__text From compostable packaging to locally-sourced ingredients, we're committed to reducing our environmental footprint.
+
+  //- Team Section
+  section.team-section
+    .team-section__container
+      h2.section-title.section-title--center Meet the Family
+      .team-grid
+        .team-member
+          .team-member__avatar 👨‍🍳
+          h3.team-member__name Joseph Donatelli III
+          p.team-member__role Head Baker
+          p.team-member__bio Third generation baker carrying on his grandfather's legacy. Joe has been making donuts since he could reach the counter.
+        
+        .team-member
+          .team-member__avatar 👩‍💼
+          h3.team-member__name Sofia Donatelli
+          p.team-member__role General Manager
+          p.team-member__bio Lorem ipsum dolor sit amet. Sofia brings her business expertise while maintaining the family's warm hospitality.
+        
+        .team-member
+          .team-member__avatar 👨‍🍳
+          h3.team-member__name Marcus Chen
+          p.team-member__role Coffee Master
+          p.team-member__bio Our certified barista Marcus has been perfecting our coffee program for over 10 years.
+
+  //- Timeline Section
+  section.timeline-section
+    .timeline-section__container
+      h2.section-title.section-title--center Our Journey
+      .timeline
+        .timeline__item
+          .timeline__year 1992
+          .timeline__content
+            h3.timeline__title The Beginning
+            p.timeline__text Maria and Joseph open Downtown Donuts with just 5 donut varieties and a dream.
+        
+        .timeline__item
+          .timeline__year 2000
+          .timeline__content
+            h3.timeline__title Growing Up
+            p.timeline__text Lorem ipsum dolor sit amet. We expand to include a full coffee bar and breakfast menu.
+        
+        .timeline__item
+          .timeline__year 2010
+          .timeline__content
+            h3.timeline__title New Generation
+            p.timeline__text Joseph III takes over as head baker, introducing new recipes while honoring tradition.
+        
+        .timeline__item
+          .timeline__year 2020
+          .timeline__content
+            h3.timeline__title Adapting & Thriving
+            p.timeline__text We launch online ordering and delivery partnerships to serve our community safely.
+        
+        .timeline__item
+          .timeline__year Today
+          .timeline__content
+            h3.timeline__title Still Going Strong
+            p.timeline__text 30+ years later, we're still making donuts the old-fashioned way - with love.
+
+  //- Visit CTA
+  section.visit-cta
+    .visit-cta__container
+      .visit-cta__content
+        h2.visit-cta__title Come Visit Us!
+        p.visit-cta__address
+          strong 123 Main Street
+          br
+          | Downtown, ST 12345
+        p.visit-cta__hours
+          strong Hours:
+          br
+          | Mon - Fri: 6am - 6pm
+          br
+          | Sat - Sun: 7am - 4pm
+        p.visit-cta__phone
+          strong Phone:
+          |  (555) 123-4567
+      .visit-cta__actions
+        a.btn.btn--primary.btn--lg(href="/menu") View Our Menu
+        a.btn.btn--secondary.btn--lg(href="/comments") Leave a Review
