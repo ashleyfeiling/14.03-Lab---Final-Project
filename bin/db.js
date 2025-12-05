@@ -1,34 +1,39 @@
 // db.js
-const mysql = require('mysql2'); // Or your chosen database driver
+require('dotenv').config();
+const mysql = require('mysql2');
 
-let connection = null; // This variable is 'closed over'
+let connection = null;
 
 function createDbConnection() {
     if (!connection) {
+        console.log('Creating new database connection');
         connection = mysql.createConnection({
-            host: 'localhost',
-            user: 'root',
-            password: '12345',
-            database: 'downtown_donuts'
+            host: process.env.DB_HOST || 'localhost',
+            user: process.env.DB_USER || 'root',
+            password: process.env.DB_PASSWORD || '',
+            database: process.env.DB_NAME || 'downtown_donuts'
         });
 
         connection.connect(err => {
             if (err) {
                 console.error('Error connecting to database:', err);
-                // Handle error appropriately, e.g., exit process
+                connection = null; // Reset so we can retry
             } else {
                 console.log('Database connected!');
             }
         });
+    } else {
+        console.log('Using existing database connection');
     }
-    console.log('Using existing database connection');
     return connection;
 }
 
 // Middleware to attach the connection to the request object
 function dbMiddleware(req, res, next) {
     req.db = createDbConnection();
-    console.log(`DB middleware id: ${req.db.threadId}, called at: ${Date.now()}`);
+    if (!req.db) {
+        console.error('Database connection not available');
+    }
     next();
 }
 
@@ -40,7 +45,7 @@ function closeDbConnection() {
                 console.error('Error closing database connection:', err);
             } else {
                 console.log('Database connection closed.');
-                connection = null; // Reset connection
+                connection = null;
             }
         });
     }
